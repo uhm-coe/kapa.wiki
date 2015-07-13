@@ -1,5 +1,3 @@
-## Contributing to KAPA Engine Development
-
 This project is still in alpha stage, and there are many tasks we need to complete before releasing the initial version. Please let us know if you are interested in contributing this project.
 
 Here is how to get started with KAPA development.
