@@ -26,17 +26,21 @@ Here is how to get started with KAPA development.
   ```
   vagrant ssh
   ```
-  4. Go to the application directory in the virtual machine and run setup commands.
+  4. Install bundler and run bundler.
+  ```
+  gem install bundler
+  bundle install
+  ```
+  5. Go to the application directory in the virtual machine and run setup commands.
   ```
   cd /vagrant/
   rake db:setup
   ```
   Now, you are running KAPA on your machine.  Open a web browser and try entering following URLs.
   ```
-  http://localhost:8080
+  http://localhost:8080/kapa
   ```
-  
-  5. Login with the following credential.
+  6. Login with the following credential.
   ```
   uid: admin
   password: admin
