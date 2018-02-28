@@ -14,10 +14,10 @@ Here is how to get started with KAPA development.
   ```
 
 ### Setup Development environment
-  Current KAPA is being tested with Ubuntu 14.04 and Ruby 2.0.0.  We found that using vagrant is very useful for keeping consistent development environments.  While it is possible to set up your own development environment, we highly recommend to use vagrant.
+  Current KAPA is being tested with Ubuntu 16.04 and Ruby 2.3.4.  We found that using vagrant is very useful for keeping consistent development environments.  While it is possible to set up your own development environment, we highly recommend using vagrant.
  
   1. Follow [this instruction](http://docs.vagrantup.com/v2/installation/index.html) and install Virtual Box and Vagrant.
-  2. Go to the application directory and start virtual machine. Please be aware that the initial launch of the virtual machine will take several minutes since the server provision script will download and install all necessary packages, i.e., Ruby, Apache, and MySQL to run a Ruby on Rails application.
+  2. Go to the application directory and start the virtual machine. Please be aware that the initial launch of the virtual machine will take several minutes since the server provision script will download and install all necessary packages, i.e., Ruby, Apache, and MySQL to run a Ruby on Rails application.
   ```
   cd kapa
   vagrant up
@@ -31,12 +31,16 @@ Here is how to get started with KAPA development.
   gem install bundler
   bundle install
   ```
+  4. Install Javascript packages.
+  ```
+  yarn install
+  ```
   5. Go to the application directory in the virtual machine and run setup commands.
   ```
   cd /vagrant/
   rake db:setup
   ```
-  Now, you are running KAPA on your machine.  Open a web browser and try entering following URLs.
+  Now, you are running KAPA test app (test/dummy) on your machine.  Open a web browser and try entering following URLs.
   ```
   http://localhost:8080/kapa
   ```
